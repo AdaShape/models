@@ -16,6 +16,7 @@ Free to test, print and remix.
 
 ## License
 Models: [CC-BY-4.0](LICENSE). Print, sell prints and remix; credit "AdaShape".
+
 The AdaShape application is licensed separately.
 
 Feedback and questions: [Discord](https://discord.gg/7nZrsKb5Y7)
