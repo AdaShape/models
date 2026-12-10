@@ -1,8 +1,8 @@
-# Pumpkins
+# Pumpkin lanterns
 
-![Pumpkins](all-of.png)
+![Pumpkin lanterns](all-of.png)
 
-A pumpkin Part Kit for AdaShape.
+A Part Kit for pumpkin lanterns. Each lantern fits an LED tea light with a 4 cm radius (8 cm diameter).
 
 - **Download:** [pumpkins.partkit](pumpkins.partkit) (use "Download raw file")
 - **Requires:** AdaShape 0.3.0 or newer: [adashape.com](https://adashape.com)
@@ -19,4 +19,4 @@ A pumpkin Part Kit for AdaShape.
 ![Pumpkin photo](pumpkin-photo.JPG)
 
 ---
-CC BY 4.0 · Attribution: "Pumpkins by AdaShape (github.com/adashape/models)" · [More models](../../../../)
+CC BY 4.0 · Attribution: "Pumpkin lanterns by AdaShape (github.com/adashape/models)" · [More models](../../../../)

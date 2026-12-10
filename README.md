@@ -17,7 +17,7 @@ Free to test, print and remix.
 | | Part Kit | Requires |
 |---|---|---|
 | <img src="models/partkit/0.3.0/minitv/preview.png" width="160"> | [Mini TV](models/partkit/0.3.0/minitv/) | AdaShape 0.3.0 |
-| <img src="models/partkit/0.3.0/pumpkins/all-of.png" width="160"> | [Pumpkins](models/partkit/0.3.0/pumpkins/) | AdaShape 0.3.0 |
+| <img src="models/partkit/0.3.0/pumpkins/all-of.png" width="160"> | [Pumpkin lanterns](models/partkit/0.3.0/pumpkins/) | AdaShape 0.3.0 |
 
 ## License
 Models: [CC BY 4.0](LICENSE). Print, sell prints and remix; credit "AdaShape (github.com/adashape/models)".
