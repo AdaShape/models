@@ -1,0 +1,5000 @@
+{
+  "format": "partkit",
+  "formatVersion": 1,
+  "componentSchemaVersion": 2,
+  "writerVersion": "0.3.0",
+  "identityMode": "unlinked",
+  "strings": [
+    {
+      "key": "1",
+      "value": "Box"
+    },
+    {
+      "key": "2",
+      "value": "Cut"
+    },
+    {
+      "key": "3",
+      "value": "Cylinder"
+    },
+    {
+      "key": "4",
+      "value": "Default Variables"
+    },
+    {
+      "key": "5",
+      "value": "InstanceProperties"
+    },
+    {
+      "key": "6",
+      "value": "Material"
+    },
+    {
+      "key": "7",
+      "value": "Name"
+    },
+    {
+      "key": "8",
+      "value": "PumpknShell-w-log"
+    },
+    {
+      "key": "9",
+      "value": "Shape"
+    },
+    {
+      "key": "10",
+      "value": "Sphere"
+    },
+    {
+      "key": "11",
+      "value": "Union"
+    },
+    {
+      "key": "12",
+      "value": "VariableSet"
+    },
+    {
+      "key": "13",
+      "value": "VariableSets"
+    },
+    {
+      "key": "14",
+      "value": "adashape-logo-rect-vertical"
+    },
+    {
+      "key": "15",
+      "value": "ash"
+    },
+    {
+      "key": "16",
+      "value": "d"
+    },
+    {
+      "key": "17",
+      "value": "face-1"
+    },
+    {
+      "key": "18",
+      "value": "face-3"
+    },
+    {
+      "key": "19",
+      "value": "face-8"
+    },
+    {
+      "key": "20",
+      "value": "face-9"
+    },
+    {
+      "key": "21",
+      "value": "nine-pumpkins-w-logo"
+    },
+    {
+      "key": "22",
+      "value": "pumpkin-face"
+    },
+    {
+      "key": "23",
+      "value": "reunus"
+    },
+    {
+      "key": "24",
+      "value": "sisalevy"
+    },
+    {
+      "key": "25",
+      "value": "taustalevy"
+    }
+  ],
+  "roots": [
+    "2",
+    "3",
+    "4"
+  ],
+  "entities": [
+    {
+      "id": "1",
+      "payload": {
+        "componentApplication": {
+          "componentKey": "431"
+        }
+      }
+    },
+    {
+      "id": "2",
+      "payload": {
+        "point3": {
+          "x": -0.33083988336343295,
+          "y": -0.44915653540338685,
+          "z": -8.881784197001252e-16
+        }
+      }
+    },
+    {
+      "id": "3",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": -1.1102230246251565e-16,
+            "y": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "4",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "1",
+          "placement": {
+            "objkey": "3"
+          }
+        },
+        "propertySetKey": "9"
+      }
+    },
+    {
+      "id": "5",
+      "payload": {
+        "color": {
+          "l": 64.20261565141293,
+          "a": 27.90883623624246,
+          "b": 46.14563091432255
+        }
+      }
+    },
+    {
+      "id": "6",
+      "payload": {
+        "stringValue": {}
+      }
+    },
+    {
+      "id": "7",
+      "payload": {
+        "material": {
+          "color": {
+            "objkey": "5"
+          },
+          "notes": {
+            "objkey": "6"
+          }
+        }
+      }
+    },
+    {
+      "id": "8",
+      "payload": {
+        "property": {
+          "entityLink": "7",
+          "name": "6"
+        }
+      }
+    },
+    {
+      "id": "9",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "8"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "10",
+      "payload": {
+        "vectorSource": {
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"scale(0.010000000000000002) translate(-211.66499999999996,-210.56900000000002)\"><g id=\"Kirjaimet\"></g><g id=\"tasot\"><path id=\"taustalevy\" d=\"M411.703,87.413l-0,246.312c-0,40.909 -33.213,74.122 -74.122,74.122l-251.833,-0c-40.909,-0 -74.121,-33.213 -74.121,-74.122l-0,-246.312c-0,-40.909 33.212,-74.122 74.121,-74.122l251.833,-0c40.909,-0 74.122,33.213 74.122,74.122Z\" style=\"fill:none;stroke:#000;stroke-width:0.36px;\"/></g></g></svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "11",
+      "payload": {
+        "scalar": {
+          "value": 1.0514036735036252
+        }
+      }
+    },
+    {
+      "id": "12",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "13",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "14",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "15",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "14"
+          }
+        }
+      }
+    },
+    {
+      "id": "16",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "17",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "18",
+      "payload": {
+        "extrusion": {
+          "profilekey": "10",
+          "referencePlacement": {
+            "objkey": "15"
+          },
+          "distance": {
+            "objkey": "11"
+          },
+          "scaleStart": {
+            "objkey": "12"
+          },
+          "scaleEnd": {
+            "objkey": "13"
+          },
+          "edgeTreatmentStart": {
+            "treatmentType": "EDGE_TREATMENT_TYPE_CHAMFER",
+            "treatmentOffset": {
+              "objkey": "103"
+            }
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "16"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "17"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "19",
+      "payload": {
+        "point3": {
+          "y": -3.9443544430639577e-8,
+          "z": -0.9023630799097289
+        }
+      }
+    },
+    {
+      "id": "20",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "19"
+          }
+        }
+      }
+    },
+    {
+      "id": "21",
+      "payload": {
+        "property": {
+          "stringValue": "25",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "22",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "21"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "23",
+      "payload": {
+        "vectorSource": {
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"scale(0.010000000000000002) translate(-210.11599999999999,-210.48899999999992)\"><g id=\"Kirjaimet\"><path id=\"A\" d=\"M64.107,202.561l53.205,-139.264l38.973,-0l52.141,139.53l-34.45,-0l-9.48,-26.471l-55.19,0l-9.262,26.151l-35.937,0.054Zm72.798,-105.6l-19.545,51.894l38.342,0l-18.797,-51.894Z\" style=\"fill:none;stroke:#000;stroke-width:0.36px;\"/><path id=\"S\" d=\"M161.276,252.686l34.675,0.485c-0,-0 0.956,-18.435 -13.27,-28.864c-9.993,-7.325 -19.582,-14.11 -47.169,-14.431c-21.849,-0.255 -32.337,4.524 -43.367,9.661c-13.067,6.086 -19.583,18.899 -20.074,26.466c-0.307,4.736 -0.316,9.497 -0.097,14.238c0.162,3.487 4.99,21.856 24.892,28.186c13.756,4.374 39.937,9.424 51.722,12.203c7.843,1.85 16.379,6.388 14.819,16.95c-0.7,4.742 -9.293,9.799 -15.497,10.558c-4.617,0.565 -15.17,0.764 -22.665,-0.194c-20.323,-2.599 -21.405,-19.468 -21.405,-19.468l-36.708,-0.194c-0,0 2.116,19.618 9.976,26.829c4.052,3.718 9.657,13.066 36.805,19.372c13.771,3.198 33.916,1.259 46.782,-1.744c11.435,-2.668 23.746,-9.201 30.413,-16.272c6.37,-6.755 9.808,-17.5 9.589,-26.151c-0.323,-12.72 -4.843,-18.709 -9.589,-24.601c-4.285,-5.321 -12.483,-9.187 -18.887,-10.752c-11.396,-2.784 -36.955,-8.237 -48.041,-11.041c-9.419,-2.383 -17.224,-6.222 -14.916,-16.95c2.15,-9.992 21.91,-11.203 30.607,-10.557c18.064,1.339 21.405,16.271 21.405,16.271Z\" style=\"fill:none;stroke:#000;stroke-width:0.36px;\"/><path id=\"H\" d=\"M250.377,354.613l-36.889,-0l0,-143.582l36.889,-0l-0,55.806l69.048,-0l0,-55.806l36.7,-0l-0,143.582l-36.7,-0l0,-59.211l-69.048,-0l-0,59.211Z\" style=\"fill:none;stroke:#000;stroke-width:0.36px;\"/></g></g></svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "24",
+      "payload": {
+        "scalar": {
+          "value": 0.4078261127989521
+        }
+      }
+    },
+    {
+      "id": "25",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "26",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "27",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "28",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "27"
+          }
+        }
+      }
+    },
+    {
+      "id": "29",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "30",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "31",
+      "payload": {
+        "extrusion": {
+          "profilekey": "23",
+          "referencePlacement": {
+            "objkey": "28"
+          },
+          "distance": {
+            "objkey": "24"
+          },
+          "scaleStart": {
+            "objkey": "25"
+          },
+          "scaleEnd": {
+            "objkey": "26"
+          },
+          "edgeTreatmentEnd": {
+            "treatmentType": "EDGE_TREATMENT_TYPE_CHAMFER",
+            "treatmentOffset": {
+              "objkey": "73"
+            }
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "29"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "30"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "32",
+      "payload": {
+        "property": {
+          "stringValue": "15",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "33",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "32"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "34",
+      "payload": {
+        "vectorSource": {
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"scale(0.1) translate(-283.62449999999995,-132.98199999999997)\"><g id=\"Kirjaimet\"><path id=\"D\" d=\"M213.82,63.347c-0,0 55.063,0.171 76.274,0.171c23.194,-0 41.798,16.259 48.693,23.921c6.896,7.661 14.642,25.879 14.642,43.415c0,17.536 -1.362,30.646 -17.025,49.63c-15.664,18.983 -43.03,22.133 -47.672,22.133l-74.912,-0l-0,-139.27Zm41.958,33.026l0.097,74.961c-0,-0 15.249,0.076 22.981,0.087c5.508,0.008 32.764,-2.398 33.089,-38.469c0.322,-35.839 -27.06,-36.039 -33.715,-36.153c-7.484,-0.129 -22.452,-0.426 -22.452,-0.426Z\" style=\"fill:none;stroke:#000;stroke-width:0.36px;\"/></g></g></svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "35",
+      "payload": {
+        "scalar": {
+          "value": 0.5394393656292447
+        }
+      }
+    },
+    {
+      "id": "36",
+      "payload": {
+        "scalar": {
+          "value": 0.1
+        }
+      }
+    },
+    {
+      "id": "37",
+      "payload": {
+        "scalar": {
+          "value": 0.1
+        }
+      }
+    },
+    {
+      "id": "38",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "39",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "38"
+          }
+        }
+      }
+    },
+    {
+      "id": "40",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "41",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "42",
+      "payload": {
+        "extrusion": {
+          "profilekey": "34",
+          "referencePlacement": {
+            "objkey": "39"
+          },
+          "distance": {
+            "objkey": "35"
+          },
+          "scaleStart": {
+            "objkey": "36"
+          },
+          "scaleEnd": {
+            "objkey": "37"
+          },
+          "edgeTreatmentStart": {
+            "treatmentType": "EDGE_TREATMENT_TYPE_CHAMFER",
+            "treatmentOffset": {
+              "objkey": "75"
+            }
+          },
+          "edgeTreatmentEnd": {
+            "treatmentOffset": {
+              "objkey": "74"
+            }
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "40"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "41"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "43",
+      "payload": {
+        "property": {
+          "stringValue": "16",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "44",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "43"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "45",
+      "payload": {
+        "vectorSource": {
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"scale(0.010000000000000002) translate(-211.66499999999996,-210.56900000000002)\"><g id=\"Kirjaimet\"></g><g id=\"tasot\"><path id=\"reunus\" d=\"M411.703,87.413l-0,246.312c-0,40.909 -33.213,74.122 -74.122,74.122l-251.833,-0c-40.909,-0 -74.121,-33.213 -74.121,-74.122l-0,-246.312c-0,-40.909 33.212,-74.122 74.121,-74.122l251.833,-0c40.909,-0 74.122,33.213 74.122,74.122Zm-24.355,4.536c0,-28.92 -23.48,-52.4 -52.4,-52.4l-245.36,-0c-28.921,-0 -52.4,23.48 -52.4,52.4l-0,237.286c-0,28.921 23.479,52.4 52.4,52.4l245.36,0c28.92,0 52.4,-23.479 52.4,-52.4l0,-237.286Z\" style=\"fill:none;stroke:#000;stroke-width:0.36px;\"/></g></g></svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "46",
+      "payload": {
+        "scalar": {
+          "value": 0.4962762954982767
+        }
+      }
+    },
+    {
+      "id": "47",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "48",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "49",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "50",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "49"
+          }
+        }
+      }
+    },
+    {
+      "id": "51",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "52",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "53",
+      "payload": {
+        "extrusion": {
+          "profilekey": "45",
+          "referencePlacement": {
+            "objkey": "50"
+          },
+          "distance": {
+            "objkey": "46"
+          },
+          "scaleStart": {
+            "objkey": "47"
+          },
+          "scaleEnd": {
+            "objkey": "48"
+          },
+          "edgeTreatmentEnd": {
+            "treatmentType": "EDGE_TREATMENT_TYPE_CHAMFER",
+            "treatmentOffset": {
+              "objkey": "72"
+            }
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "51"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "52"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "54",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "55",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "54"
+          }
+        }
+      }
+    },
+    {
+      "id": "56",
+      "payload": {
+        "property": {
+          "stringValue": "23",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "57",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "56"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "58",
+      "payload": {
+        "vectorSource": {
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"scale(0.010000000000000002) translate(-212.26800000000003,-210.592)\"><g id=\"Kirjaimet\"></g><g id=\"tasot\"><path id=\"sisalevy\" d=\"M387.348,91.949l0,237.286c0,28.921 -23.48,52.4 -52.4,52.4l-245.36,0c-28.921,0 -52.4,-23.479 -52.4,-52.4l-0,-237.286c-0,-28.92 23.479,-52.4 52.4,-52.4l245.36,-0c28.92,-0 52.4,23.48 52.4,52.4Z\" style=\"fill:none;stroke:#000;stroke-width:0.36px;\"/></g></g></svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "59",
+      "payload": {
+        "scalar": {
+          "value": 0.1741259114174192
+        }
+      }
+    },
+    {
+      "id": "60",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "61",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "62",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "63",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "62"
+          }
+        }
+      }
+    },
+    {
+      "id": "64",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "65",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "66",
+      "payload": {
+        "extrusion": {
+          "profilekey": "58",
+          "referencePlacement": {
+            "objkey": "63"
+          },
+          "distance": {
+            "objkey": "59"
+          },
+          "scaleStart": {
+            "objkey": "60"
+          },
+          "scaleEnd": {
+            "objkey": "61"
+          },
+          "edgeTreatmentEnd": {
+            "treatmentType": "EDGE_TREATMENT_TYPE_CHAMFER",
+            "treatmentOffset": {
+              "objkey": "71"
+            }
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "64"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "65"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "67",
+      "payload": {
+        "point3": {
+          "z": 0.12584868590271886
+        }
+      }
+    },
+    {
+      "id": "68",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "67"
+          }
+        }
+      }
+    },
+    {
+      "id": "69",
+      "payload": {
+        "property": {
+          "stringValue": "24",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "70",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "69"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "71",
+      "payload": {
+        "scalar": {
+          "value": 0.061747438217228
+        }
+      }
+    },
+    {
+      "id": "72",
+      "payload": {
+        "scalar": {
+          "value": 0.030630728670311913
+        }
+      }
+    },
+    {
+      "id": "73",
+      "payload": {
+        "scalar": {
+          "value": 0.027471799398824367
+        }
+      }
+    },
+    {
+      "id": "74",
+      "payload": {
+        "scalar": {}
+      }
+    },
+    {
+      "id": "75",
+      "payload": {
+        "scalar": {
+          "value": 0.024606380129078842
+        }
+      }
+    },
+    {
+      "id": "76",
+      "payload": {
+        "unionGroup": {
+          "partIds": {
+            "complete": {
+              "elements": [
+                "104",
+                "105",
+                "106"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "77",
+      "payload": {
+        "property": {
+          "stringValue": "11",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "78",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "77"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "79",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "80",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "79"
+          }
+        }
+      }
+    },
+    {
+      "id": "81",
+      "payload": {
+        "point3": {
+          "x": 0.7905317204179116,
+          "y": 0.7746815129032156,
+          "z": 0.12088239938020706
+        }
+      }
+    },
+    {
+      "id": "82",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "81"
+          }
+        }
+      }
+    },
+    {
+      "id": "83",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_CUT",
+          "entityA": "107",
+          "entityB": "108"
+        }
+      }
+    },
+    {
+      "id": "84",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "85",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "84"
+          }
+        }
+      }
+    },
+    {
+      "id": "86",
+      "payload": {
+        "point3": {
+          "x": 0.0039229052247353735,
+          "y": -0.005829031873700874,
+          "z": 0.05933954939246178
+        }
+      }
+    },
+    {
+      "id": "87",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "86"
+          }
+        }
+      }
+    },
+    {
+      "id": "88",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "89",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_UNION",
+          "entityA": "111",
+          "entityB": "112",
+          "blendRadius": {
+            "objkey": "88"
+          }
+        }
+      }
+    },
+    {
+      "id": "90",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "91",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "90"
+          }
+        }
+      }
+    },
+    {
+      "id": "92",
+      "payload": {
+        "point3": {
+          "x": 0.7873877929340811,
+          "y": 0.790189445781686,
+          "z": 0.17187023162841797
+        }
+      }
+    },
+    {
+      "id": "93",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "92"
+          }
+        }
+      }
+    },
+    {
+      "id": "94",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_CUT",
+          "entityA": "141",
+          "entityB": "142"
+        }
+      }
+    },
+    {
+      "id": "95",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "96",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "95"
+          }
+        }
+      }
+    },
+    {
+      "id": "97",
+      "payload": {
+        "point3": {
+          "x": 0.7873877929340811,
+          "y": 0.790189445781686,
+          "z": 0.16828624966123873
+        }
+      }
+    },
+    {
+      "id": "98",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "97"
+          }
+        }
+      }
+    },
+    {
+      "id": "99",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_CUT",
+          "entityA": "145",
+          "entityB": "146"
+        }
+      }
+    },
+    {
+      "id": "100",
+      "payload": {
+        "point3": {
+          "x": -0.3477231934531364,
+          "y": 0.335673783310251,
+          "z": 1.9727799892425537
+        }
+      }
+    },
+    {
+      "id": "101",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "y": -0.9999999999999989,
+            "z": -4.371139000758362e-8
+          },
+          "position": {
+            "objkey": "100"
+          }
+        }
+      }
+    },
+    {
+      "id": "102",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "99",
+          "placement": {
+            "objkey": "101"
+          }
+        },
+        "propertySetKey": "148"
+      }
+    },
+    {
+      "id": "103",
+      "payload": {
+        "scalar": {
+          "value": 0.05529011954040435
+        }
+      }
+    },
+    {
+      "id": "104",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "18",
+          "placement": {
+            "objkey": "20"
+          }
+        },
+        "propertySetKey": "22"
+      }
+    },
+    {
+      "id": "105",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "53",
+          "placement": {
+            "objkey": "55"
+          }
+        },
+        "propertySetKey": "57"
+      }
+    },
+    {
+      "id": "106",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "66",
+          "placement": {
+            "objkey": "68"
+          }
+        },
+        "propertySetKey": "70"
+      }
+    },
+    {
+      "id": "107",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "76",
+          "placement": {
+            "objkey": "80"
+          }
+        },
+        "propertySetKey": "78"
+      }
+    },
+    {
+      "id": "108",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "42",
+          "placement": {
+            "objkey": "82"
+          }
+        },
+        "propertySetKey": "44"
+      }
+    },
+    {
+      "id": "109",
+      "payload": {
+        "property": {
+          "stringValue": "2",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "110",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "109"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "111",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "83",
+          "placement": {
+            "objkey": "85"
+          }
+        },
+        "propertySetKey": "110"
+      }
+    },
+    {
+      "id": "112",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "31",
+          "placement": {
+            "objkey": "87"
+          }
+        },
+        "propertySetKey": "33"
+      }
+    },
+    {
+      "id": "113",
+      "payload": {
+        "property": {
+          "stringValue": "11",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "114",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "113"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "115",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "116",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "115"
+          }
+        }
+      }
+    },
+    {
+      "id": "117",
+      "payload": {
+        "vectorSource": {
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"scale(0.1) translate(-283.62449999999995,-132.98199999999997)\"><g id=\"Kirjaimet\"><path id=\"D\" d=\"M213.82,63.347c-0,0 55.063,0.171 76.274,0.171c23.194,-0 41.798,16.259 48.693,23.921c6.896,7.661 14.642,25.879 14.642,43.415c0,17.536 -1.362,30.646 -17.025,49.63c-15.664,18.983 -43.03,22.133 -47.672,22.133l-74.912,-0l-0,-139.27Zm41.958,33.026l0.097,74.961c-0,-0 15.249,0.076 22.981,0.087c5.508,0.008 32.764,-2.398 33.089,-38.469c0.322,-35.839 -27.06,-36.039 -33.715,-36.153c-7.484,-0.129 -22.452,-0.426 -22.452,-0.426Z\" style=\"fill:none;stroke:#000;stroke-width:0.36px;\"/></g></g></svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "118",
+      "payload": {
+        "scalar": {
+          "value": 0.5394393656292447
+        }
+      }
+    },
+    {
+      "id": "119",
+      "payload": {
+        "scalar": {
+          "value": 0.10797624245066291
+        }
+      }
+    },
+    {
+      "id": "120",
+      "payload": {
+        "scalar": {
+          "value": 0.1
+        }
+      }
+    },
+    {
+      "id": "121",
+      "payload": {
+        "scalar": {
+          "value": 0.15053159570120994
+        }
+      }
+    },
+    {
+      "id": "122",
+      "payload": {
+        "scalar": {}
+      }
+    },
+    {
+      "id": "123",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "124",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "125",
+      "payload": {
+        "extrusion": {
+          "profilekey": "117",
+          "referencePlacement": {
+            "objkey": "116"
+          },
+          "distance": {
+            "objkey": "118"
+          },
+          "scaleStart": {
+            "objkey": "119"
+          },
+          "scaleEnd": {
+            "objkey": "120"
+          },
+          "edgeTreatmentStart": {
+            "treatmentType": "EDGE_TREATMENT_TYPE_CHAMFER",
+            "treatmentOffset": {
+              "objkey": "121"
+            }
+          },
+          "edgeTreatmentEnd": {
+            "treatmentType": "EDGE_TREATMENT_TYPE_CHAMFER",
+            "treatmentOffset": {
+              "objkey": "122"
+            }
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "123"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "124"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "126",
+      "payload": {
+        "property": {
+          "stringValue": "16",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "127",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "126"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "128",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "129",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "128"
+          }
+        }
+      }
+    },
+    {
+      "id": "130",
+      "payload": {
+        "vectorSource": {
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"scale(0.1) translate(-283.62449999999995,-132.98199999999997)\"><g id=\"Kirjaimet\"><path id=\"D\" d=\"M213.82,63.347c-0,0 55.063,0.171 76.274,0.171c23.194,-0 41.798,16.259 48.693,23.921c6.896,7.661 14.642,25.879 14.642,43.415c0,17.536 -1.362,30.646 -17.025,49.63c-15.664,18.983 -43.03,22.133 -47.672,22.133l-74.912,-0l-0,-139.27Zm41.958,33.026l0.097,74.961c-0,-0 15.249,0.076 22.981,0.087c5.508,0.008 32.764,-2.398 33.089,-38.469c0.322,-35.839 -27.06,-36.039 -33.715,-36.153c-7.484,-0.129 -22.452,-0.426 -22.452,-0.426Z\" style=\"fill:none;stroke:#000;stroke-width:0.36px;\"/></g></g></svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "131",
+      "payload": {
+        "scalar": {
+          "value": 0.5394393656292447
+        }
+      }
+    },
+    {
+      "id": "132",
+      "payload": {
+        "scalar": {
+          "value": 0.09072074717773777
+        }
+      }
+    },
+    {
+      "id": "133",
+      "payload": {
+        "scalar": {
+          "value": 0.1
+        }
+      }
+    },
+    {
+      "id": "134",
+      "payload": {
+        "scalar": {
+          "value": 0.14150260872970524
+        }
+      }
+    },
+    {
+      "id": "135",
+      "payload": {
+        "scalar": {}
+      }
+    },
+    {
+      "id": "136",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "137",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "138",
+      "payload": {
+        "extrusion": {
+          "profilekey": "130",
+          "referencePlacement": {
+            "objkey": "129"
+          },
+          "distance": {
+            "objkey": "131"
+          },
+          "scaleStart": {
+            "objkey": "132"
+          },
+          "scaleEnd": {
+            "objkey": "133"
+          },
+          "edgeTreatmentStart": {
+            "treatmentType": "EDGE_TREATMENT_TYPE_CHAMFER",
+            "treatmentOffset": {
+              "objkey": "134"
+            }
+          },
+          "edgeTreatmentEnd": {
+            "treatmentOffset": {
+              "objkey": "135"
+            }
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "136"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "137"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "139",
+      "payload": {
+        "property": {
+          "stringValue": "16",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "140",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "139"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "141",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "89",
+          "placement": {
+            "objkey": "91"
+          }
+        },
+        "propertySetKey": "114"
+      }
+    },
+    {
+      "id": "142",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "125",
+          "placement": {
+            "objkey": "93"
+          }
+        },
+        "propertySetKey": "127"
+      }
+    },
+    {
+      "id": "143",
+      "payload": {
+        "property": {
+          "stringValue": "2",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "144",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "143"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "145",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "94",
+          "placement": {
+            "objkey": "96"
+          }
+        },
+        "propertySetKey": "144"
+      }
+    },
+    {
+      "id": "146",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "138",
+          "placement": {
+            "objkey": "98"
+          }
+        },
+        "propertySetKey": "140"
+      }
+    },
+    {
+      "id": "147",
+      "payload": {
+        "property": {
+          "stringValue": "2",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "148",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "147"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "149",
+      "payload": {
+        "propertySet": {
+          "name": "13"
+        }
+      }
+    },
+    {
+      "id": "150",
+      "payload": {
+        "component": {
+          "rootKeys": [
+            "102"
+          ],
+          "registryKey": "149",
+          "name": "14"
+        }
+      }
+    },
+    {
+      "id": "151",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "154"
+          ],
+          "name": "13"
+        }
+      }
+    },
+    {
+      "id": "152",
+      "payload": {
+        "property": {
+          "stringValue": "4",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "153",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "152"
+          ],
+          "name": "12"
+        }
+      }
+    },
+    {
+      "id": "154",
+      "payload": {
+        "property": {
+          "propertySetReferenceKey": "153",
+          "name": "12"
+        }
+      }
+    },
+    {
+      "id": "155",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "156",
+      "payload": {
+        "scalar": {
+          "value": 2.6584088032060444
+        }
+      }
+    },
+    {
+      "id": "157",
+      "payload": {
+        "sphere": {
+          "center": {
+            "objkey": "155"
+          },
+          "radius": {
+            "objkey": "156"
+          }
+        }
+      }
+    },
+    {
+      "id": "158",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "159",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "158"
+          }
+        }
+      }
+    },
+    {
+      "id": "160",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "157",
+          "placement": {
+            "objkey": "159"
+          }
+        }
+      }
+    },
+    {
+      "id": "161",
+      "payload": {
+        "scalar": {
+          "value": 0.737984036329135
+        }
+      }
+    },
+    {
+      "id": "162",
+      "payload": {
+        "scalar": {
+          "value": 0.6555498975524232
+        }
+      }
+    },
+    {
+      "id": "163",
+      "payload": {
+        "scalar": {
+          "value": 1.0004408122737944
+        }
+      }
+    },
+    {
+      "id": "164",
+      "payload": {
+        "scaleXYZ": {
+          "scaleX": {
+            "objkey": "161"
+          },
+          "scaleY": {
+            "objkey": "162"
+          },
+          "scaleZ": {
+            "objkey": "163"
+          },
+          "sourceKey": "160"
+        }
+      }
+    },
+    {
+      "id": "165",
+      "payload": {
+        "point3": {
+          "z": 1.5184295177459717
+        }
+      }
+    },
+    {
+      "id": "166",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "165"
+          }
+        }
+      }
+    },
+    {
+      "id": "167",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "168",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "167"
+          }
+        }
+      }
+    },
+    {
+      "id": "169",
+      "payload": {
+        "scalar": {
+          "value": 1.3436815761033811
+        }
+      }
+    },
+    {
+      "id": "170",
+      "payload": {
+        "constructionCircle": {
+          "placement": {
+            "objkey": "168"
+          },
+          "radius": {
+            "objkey": "169"
+          }
+        }
+      }
+    },
+    {
+      "id": "171",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "164",
+          "placement": {
+            "objkey": "166"
+          }
+        },
+        "propertySetKey": "276"
+      }
+    },
+    {
+      "id": "172",
+      "payload": {
+        "scalar": {
+          "value": 360.0
+        }
+      }
+    },
+    {
+      "id": "173",
+      "payload": {
+        "circularArray": {
+          "sourcekey": "171",
+          "count": 9,
+          "angle": {
+            "objkey": "172"
+          },
+          "frameAlong": "FRAME_Y_ALONG_Y",
+          "circle": {
+            "objkey": "170"
+          },
+          "sourcePlacement": "ARRAY_SOURCE_PLACEMENT_ORIGIN"
+        }
+      }
+    },
+    {
+      "id": "174",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "175",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "174"
+          }
+        }
+      }
+    },
+    {
+      "id": "176",
+      "payload": {
+        "point3": {
+          "x": -5.029279948366751,
+          "y": -5.2376573371983115,
+          "z": -1.5932906864370753
+        }
+      }
+    },
+    {
+      "id": "177",
+      "payload": {
+        "point3": {
+          "x": 5.029279948366751,
+          "y": 5.2376573371983115,
+          "z": 1.5932906864370753
+        }
+      }
+    },
+    {
+      "id": "178",
+      "payload": {
+        "modelbox": {
+          "box": {
+            "minPoint": {
+              "objkey": "176"
+            },
+            "maxPoint": {
+              "objkey": "177"
+            }
+          },
+          "style": "EDGE_STYLE_SHARP",
+          "styleRadius": 0.1
+        }
+      }
+    },
+    {
+      "id": "179",
+      "payload": {
+        "point3": {
+          "z": -3.927288907503356
+        }
+      }
+    },
+    {
+      "id": "180",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "179"
+          }
+        }
+      }
+    },
+    {
+      "id": "181",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "173",
+          "placement": {
+            "objkey": "175"
+          }
+        },
+        "propertySetKey": "276"
+      }
+    },
+    {
+      "id": "182",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "178",
+          "placement": {
+            "objkey": "180"
+          }
+        },
+        "propertySetKey": "278"
+      }
+    },
+    {
+      "id": "183",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_CUT",
+          "entityA": "181",
+          "entityB": "182"
+        }
+      }
+    },
+    {
+      "id": "184",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "185",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "184"
+          }
+        }
+      }
+    },
+    {
+      "id": "186",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "187",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "186"
+          }
+        }
+      }
+    },
+    {
+      "id": "188",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "173",
+          "placement": {
+            "objkey": "187"
+          }
+        },
+        "propertySetKey": "276"
+      }
+    },
+    {
+      "id": "189",
+      "payload": {
+        "cloneReferenced": {
+          "linkId": "188"
+        }
+      }
+    },
+    {
+      "id": "190",
+      "payload": {
+        "scalar": {
+          "value": -0.4
+        }
+      }
+    },
+    {
+      "id": "191",
+      "payload": {
+        "surfaceOffset": {
+          "distance": {
+            "objkey": "190"
+          },
+          "sourceKey": "189"
+        }
+      }
+    },
+    {
+      "id": "192",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "193",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "192"
+          }
+        }
+      }
+    },
+    {
+      "id": "194",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "328",
+          "placement": {
+            "objkey": "185"
+          }
+        },
+        "propertySetKey": "280"
+      }
+    },
+    {
+      "id": "195",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "191",
+          "placement": {
+            "objkey": "193"
+          }
+        },
+        "propertySetKey": "276"
+      }
+    },
+    {
+      "id": "196",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_CUT",
+          "entityA": "194",
+          "entityB": "195"
+        }
+      }
+    },
+    {
+      "id": "197",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "198",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "197"
+          }
+        }
+      }
+    },
+    {
+      "id": "199",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "200",
+      "payload": {
+        "point3": {
+          "z": 4.0
+        }
+      }
+    },
+    {
+      "id": "201",
+      "payload": {
+        "constructionline": {
+          "start": {
+            "objkey": "199"
+          },
+          "end": {
+            "objkey": "200"
+          }
+        }
+      }
+    },
+    {
+      "id": "202",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "203",
+      "payload": {
+        "cylinder": {
+          "axis": {
+            "objkey": "201"
+          },
+          "radius": {
+            "objkey": "202"
+          }
+        }
+      }
+    },
+    {
+      "id": "204",
+      "payload": {
+        "point3": {
+          "z": -3.1227915287017822
+        }
+      }
+    },
+    {
+      "id": "205",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "204"
+          }
+        }
+      }
+    },
+    {
+      "id": "206",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "196",
+          "placement": {
+            "objkey": "198"
+          }
+        },
+        "propertySetKey": "282"
+      }
+    },
+    {
+      "id": "207",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "203",
+          "placement": {
+            "objkey": "205"
+          }
+        },
+        "propertySetKey": "284"
+      }
+    },
+    {
+      "id": "208",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_CUT",
+          "entityA": "206",
+          "entityB": "207"
+        }
+      }
+    },
+    {
+      "id": "209",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "210",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "209"
+          }
+        }
+      }
+    },
+    {
+      "id": "211",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "212",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "211"
+          }
+        }
+      }
+    },
+    {
+      "id": "213",
+      "payload": {
+        "vectorSource": {
+          "metadata": "{\"schemaVersion\":\"1.6.0\",\"shapes\":[{\"type\":\"boolean\",\"id\":\"s3\",\"operation\":\"union\",\"children\":[{\"id\":\"s2\",\"path\":{\"contours\":[{\"start\":{\"x\":0.45920000000000116,\"y\":-0.573129411764705},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":1.4592000000000012,\"y\":-0.573129411764705}},{\"type\":\"line\",\"to\":{\"x\":1.4592000000000012,\"y\":0.42687058823529495}},{\"type\":\"line\",\"to\":{\"x\":0.45920000000000116,\"y\":0.42687058823529495}}],\"closed\":true}]},\"transform\":{\"translate\":{\"x\":-0.9592000000000012,\"y\":0.073129411764705},\"rotateDeg\":-46.89324610645616},\"style\":{\"fill\":\"#dedede\",\"fillOpacity\":0.8,\"stroke\":\"#333333\",\"strokeWidth\":0.5},\"fillRule\":\"nonzero\",\"type\":\"rect\",\"cornerRadius\":0},{\"id\":\"s1\",\"path\":{\"contours\":[{\"start\":{\"x\":-0.5,\"y\":-0.5},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.5}}],\"closed\":true}]},\"transform\":{\"translate\":{\"x\":0,\"y\":0},\"rotateDeg\":0},\"style\":{\"fill\":\"#dedede\",\"fillOpacity\":0.8,\"stroke\":\"#333333\",\"strokeWidth\":0.5},\"fillRule\":\"nonzero\",\"type\":\"rect\",\"cornerRadius\":0}],\"result\":{\"contours\":[{\"start\":{\"x\":-0.5,\"y\":-0.197494},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":-0.706721,\"y\":0.023361}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.216853}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.197494,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.023361,\"y\":0.706721}},{\"type\":\"line\",\"to\":{\"x\":0.216853,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.197494}},{\"type\":\"line\",\"to\":{\"x\":0.706721,\"y\":-0.023361}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.216853}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":0.197494,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.023361,\"y\":-0.706721}},{\"type\":\"line\",\"to\":{\"x\":-0.216853,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":-0.197494}}],\"closed\":true}]},\"path\":{\"contours\":[{\"start\":{\"x\":-0.538213279913145,\"y\":-0.15666798844230806},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":-0.6099753598057772,\"y\":-0.07999936670243993}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.6033607505602168,\"y\":0.12010676547425048}},{\"type\":\"line\",\"to\":{\"x\":-0.5448278891587054,\"y\":0.1748938476686151}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.5,\"y\":0.2782542223884308}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.3584265}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.3584265,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.25341374589918275,\"y\":0.5}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.15666798844230806,\"y\":0.538213279913145}},{\"type\":\"line\",\"to\":{\"x\":-0.07999936670243993,\"y\":0.6099753598057772}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.12010676547425048,\"y\":0.6033607505602168}},{\"type\":\"line\",\"to\":{\"x\":0.1748938476686151,\"y\":0.5448278891587054}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.2782542223884308,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.3584265,\"y\":0.5}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.5,\"y\":0.3584265}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.25341374589918275}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.538213279913145,\"y\":0.15666798844230806}},{\"type\":\"line\",\"to\":{\"x\":0.6099753598057772,\"y\":0.07999936670243993}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.6033607505602168,\"y\":-0.12010676547425048}},{\"type\":\"line\",\"to\":{\"x\":0.5448278891587054,\"y\":-0.1748938476686151}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.5,\"y\":-0.2782542223884308}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.3584265}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.3584265,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":0.25341374589918275,\"y\":-0.5}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.15666798844230806,\"y\":-0.538213279913145}},{\"type\":\"line\",\"to\":{\"x\":0.07999936670243993,\"y\":-0.6099753598057772}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.12010676547425048,\"y\":-0.6033607505602168}},{\"type\":\"line\",\"to\":{\"x\":-0.1748938476686151,\"y\":-0.5448278891587054}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.2782542223884308,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.3584265,\"y\":-0.5}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.5,\"y\":-0.3584265}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":-0.25341374589918275}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.538213279913145,\"y\":-0.15666798844230806}}],\"closed\":true}]},\"transform\":{\"translate\":{\"x\":0,\"y\":0},\"rotateDeg\":0},\"style\":{\"fill\":\"#dedede\",\"fillOpacity\":0.8,\"stroke\":\"#333333\",\"strokeWidth\":0.5},\"fillRule\":\"evenodd\",\"modelingProperties\":{\"transformAllowScale\":false,\"transformAllowScaleNonUniform\":false},\"edgeTreatment\":{\"kind\":\"radius\",\"value\":0.14157377189575954}}]}",
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32.963773mm\" height=\"32.963773mm\" viewBox=\"-1.648189 -1.648189 3.296377 3.296377\">\n  <path d=\"M -0.538213,-0.156668 L -0.609975,-0.079999 A 0.141574 0.141574 0 0 0 -0.603361,0.120107 L -0.544828,0.174894 A 0.141574 0.141574 0 0 1 -0.5,0.278254 L -0.5,0.358427 A 0.141574 0.141574 0 0 0 -0.358426,0.5 L -0.253414,0.5 A 0.141574 0.141574 0 0 1 -0.156668,0.538213 L -0.079999,0.609975 A 0.141574 0.141574 0 0 0 0.120107,0.603361 L 0.174894,0.544828 A 0.141574 0.141574 0 0 1 0.278254,0.5 L 0.358427,0.5 A 0.141574 0.141574 0 0 0 0.5,0.358427 L 0.5,0.253414 A 0.141574 0.141574 0 0 1 0.538213,0.156668 L 0.609975,0.079999 A 0.141574 0.141574 0 0 0 0.603361,-0.120107 L 0.544828,-0.174894 A 0.141574 0.141574 0 0 1 0.5,-0.278254 L 0.5,-0.358426 A 0.141574 0.141574 0 0 0 0.358427,-0.5 L 0.253414,-0.5 A 0.141574 0.141574 0 0 1 0.156668,-0.538213 L 0.079999,-0.609975 A 0.141574 0.141574 0 0 0 -0.120107,-0.603361 L -0.174894,-0.544828 A 0.141574 0.141574 0 0 1 -0.278254,-0.5 L -0.358426,-0.5 A 0.141574 0.141574 0 0 0 -0.5,-0.358426 L -0.5,-0.253414 A 0.141574 0.141574 0 0 1 -0.538213,-0.156668 Z\" fill=\"#dedede\" fill-opacity=\"0.8\" stroke=\"#333333\" stroke-width=\"0.5\" fill-rule=\"evenodd\"/>\n</svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "214",
+      "payload": {
+        "scalar": {
+          "value": 0.7200086001600499
+        }
+      }
+    },
+    {
+      "id": "215",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "216",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "217",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "218",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "219",
+      "payload": {
+        "extrusion": {
+          "profilekey": "213",
+          "referencePlacement": {
+            "objkey": "212"
+          },
+          "distance": {
+            "objkey": "214"
+          },
+          "scaleStart": {
+            "objkey": "215"
+          },
+          "scaleEnd": {
+            "objkey": "216"
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "217"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "218"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "220",
+      "payload": {
+        "point3": {
+          "z": -0.3600043058395386
+        }
+      }
+    },
+    {
+      "id": "221",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "220"
+          }
+        }
+      }
+    },
+    {
+      "id": "222",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "219",
+          "placement": {
+            "objkey": "221"
+          }
+        }
+      }
+    },
+    {
+      "id": "223",
+      "payload": {
+        "scalar": {
+          "value": 0.8934907890957166
+        }
+      }
+    },
+    {
+      "id": "224",
+      "payload": {
+        "scalar": {
+          "value": 0.8934907890957166
+        }
+      }
+    },
+    {
+      "id": "225",
+      "payload": {
+        "scalar": {
+          "value": 0.8934907890957166
+        }
+      }
+    },
+    {
+      "id": "226",
+      "payload": {
+        "scaleXYZ": {
+          "scaleX": {
+            "objkey": "223"
+          },
+          "scaleY": {
+            "objkey": "224"
+          },
+          "scaleZ": {
+            "objkey": "225"
+          },
+          "sourceKey": "222"
+        }
+      }
+    },
+    {
+      "id": "227",
+      "payload": {
+        "point3": {
+          "z": 0.3600043058395386
+        }
+      }
+    },
+    {
+      "id": "228",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "227"
+          }
+        }
+      }
+    },
+    {
+      "id": "229",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "230",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "229"
+          }
+        }
+      }
+    },
+    {
+      "id": "231",
+      "payload": {
+        "vectorSource": {
+          "metadata": "{\"schemaVersion\":\"1.6.0\",\"shapes\":[{\"type\":\"boolean\",\"id\":\"s3\",\"operation\":\"union\",\"children\":[{\"id\":\"s2\",\"path\":{\"contours\":[{\"start\":{\"x\":0.45920000000000116,\"y\":-0.573129411764705},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":1.4592000000000012,\"y\":-0.573129411764705}},{\"type\":\"line\",\"to\":{\"x\":1.4592000000000012,\"y\":0.42687058823529495}},{\"type\":\"line\",\"to\":{\"x\":0.45920000000000116,\"y\":0.42687058823529495}}],\"closed\":true}]},\"transform\":{\"translate\":{\"x\":-0.9592000000000012,\"y\":0.073129411764705},\"rotateDeg\":-46.89324610645616},\"style\":{\"fill\":\"#dedede\",\"fillOpacity\":0.8,\"stroke\":\"#333333\",\"strokeWidth\":0.5},\"fillRule\":\"nonzero\",\"type\":\"rect\",\"cornerRadius\":0},{\"id\":\"s1\",\"path\":{\"contours\":[{\"start\":{\"x\":-0.5,\"y\":-0.5},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.5}}],\"closed\":true}]},\"transform\":{\"translate\":{\"x\":0,\"y\":0},\"rotateDeg\":0},\"style\":{\"fill\":\"#dedede\",\"fillOpacity\":0.8,\"stroke\":\"#333333\",\"strokeWidth\":0.5},\"fillRule\":\"nonzero\",\"type\":\"rect\",\"cornerRadius\":0}],\"result\":{\"contours\":[{\"start\":{\"x\":-0.5,\"y\":-0.197494},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":-0.706721,\"y\":0.023361}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.216853}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.197494,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.023361,\"y\":0.706721}},{\"type\":\"line\",\"to\":{\"x\":0.216853,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.197494}},{\"type\":\"line\",\"to\":{\"x\":0.706721,\"y\":-0.023361}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.216853}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":0.197494,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.023361,\"y\":-0.706721}},{\"type\":\"line\",\"to\":{\"x\":-0.216853,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":-0.197494}}],\"closed\":true}]},\"path\":{\"contours\":[{\"start\":{\"x\":-0.538213279913145,\"y\":-0.15666798844230806},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":-0.6099753598057772,\"y\":-0.07999936670243993}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.6033607505602168,\"y\":0.12010676547425048}},{\"type\":\"line\",\"to\":{\"x\":-0.5448278891587054,\"y\":0.1748938476686151}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.5,\"y\":0.2782542223884308}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.3584265}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.3584265,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.25341374589918275,\"y\":0.5}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.15666798844230806,\"y\":0.538213279913145}},{\"type\":\"line\",\"to\":{\"x\":-0.07999936670243993,\"y\":0.6099753598057772}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.12010676547425048,\"y\":0.6033607505602168}},{\"type\":\"line\",\"to\":{\"x\":0.1748938476686151,\"y\":0.5448278891587054}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.2782542223884308,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.3584265,\"y\":0.5}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.5,\"y\":0.3584265}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.25341374589918275}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.538213279913145,\"y\":0.15666798844230806}},{\"type\":\"line\",\"to\":{\"x\":0.6099753598057772,\"y\":0.07999936670243993}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.6033607505602168,\"y\":-0.12010676547425048}},{\"type\":\"line\",\"to\":{\"x\":0.5448278891587054,\"y\":-0.1748938476686151}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.5,\"y\":-0.2782542223884308}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.3584265}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.3584265,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":0.25341374589918275,\"y\":-0.5}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.15666798844230806,\"y\":-0.538213279913145}},{\"type\":\"line\",\"to\":{\"x\":0.07999936670243993,\"y\":-0.6099753598057772}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.12010676547425048,\"y\":-0.6033607505602168}},{\"type\":\"line\",\"to\":{\"x\":-0.1748938476686151,\"y\":-0.5448278891587054}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.2782542223884308,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.3584265,\"y\":-0.5}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.5,\"y\":-0.3584265}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":-0.25341374589918275}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.538213279913145,\"y\":-0.15666798844230806}}],\"closed\":true}]},\"transform\":{\"translate\":{\"x\":0,\"y\":0},\"rotateDeg\":0},\"style\":{\"fill\":\"#dedede\",\"fillOpacity\":0.8,\"stroke\":\"#333333\",\"strokeWidth\":0.5},\"fillRule\":\"evenodd\",\"modelingProperties\":{\"transformAllowScale\":false,\"transformAllowScaleNonUniform\":false},\"edgeTreatment\":{\"kind\":\"radius\",\"value\":0.14157377189575954}}]}",
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32.963773mm\" height=\"32.963773mm\" viewBox=\"-1.648189 -1.648189 3.296377 3.296377\">\n  <path d=\"M -0.538213,-0.156668 L -0.609975,-0.079999 A 0.141574 0.141574 0 0 0 -0.603361,0.120107 L -0.544828,0.174894 A 0.141574 0.141574 0 0 1 -0.5,0.278254 L -0.5,0.358427 A 0.141574 0.141574 0 0 0 -0.358426,0.5 L -0.253414,0.5 A 0.141574 0.141574 0 0 1 -0.156668,0.538213 L -0.079999,0.609975 A 0.141574 0.141574 0 0 0 0.120107,0.603361 L 0.174894,0.544828 A 0.141574 0.141574 0 0 1 0.278254,0.5 L 0.358427,0.5 A 0.141574 0.141574 0 0 0 0.5,0.358427 L 0.5,0.253414 A 0.141574 0.141574 0 0 1 0.538213,0.156668 L 0.609975,0.079999 A 0.141574 0.141574 0 0 0 0.603361,-0.120107 L 0.544828,-0.174894 A 0.141574 0.141574 0 0 1 0.5,-0.278254 L 0.5,-0.358426 A 0.141574 0.141574 0 0 0 0.358427,-0.5 L 0.253414,-0.5 A 0.141574 0.141574 0 0 1 0.156668,-0.538213 L 0.079999,-0.609975 A 0.141574 0.141574 0 0 0 -0.120107,-0.603361 L -0.174894,-0.544828 A 0.141574 0.141574 0 0 1 -0.278254,-0.5 L -0.358426,-0.5 A 0.141574 0.141574 0 0 0 -0.5,-0.358426 L -0.5,-0.253414 A 0.141574 0.141574 0 0 1 -0.538213,-0.156668 Z\" fill=\"#dedede\" fill-opacity=\"0.8\" stroke=\"#333333\" stroke-width=\"0.5\" fill-rule=\"evenodd\"/>\n</svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "232",
+      "payload": {
+        "scalar": {
+          "value": 0.7200086001600499
+        }
+      }
+    },
+    {
+      "id": "233",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "234",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "235",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "236",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "237",
+      "payload": {
+        "extrusion": {
+          "profilekey": "231",
+          "referencePlacement": {
+            "objkey": "230"
+          },
+          "distance": {
+            "objkey": "232"
+          },
+          "scaleStart": {
+            "objkey": "233"
+          },
+          "scaleEnd": {
+            "objkey": "234"
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "235"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "236"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "238",
+      "payload": {
+        "point3": {
+          "z": -0.3600043058395386
+        }
+      }
+    },
+    {
+      "id": "239",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "238"
+          }
+        }
+      }
+    },
+    {
+      "id": "240",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "237",
+          "placement": {
+            "objkey": "239"
+          }
+        }
+      }
+    },
+    {
+      "id": "241",
+      "payload": {
+        "scalar": {
+          "value": 0.6522883238647611
+        }
+      }
+    },
+    {
+      "id": "242",
+      "payload": {
+        "scalar": {
+          "value": 0.6522883238647611
+        }
+      }
+    },
+    {
+      "id": "243",
+      "payload": {
+        "scalar": {
+          "value": 0.6522883238647611
+        }
+      }
+    },
+    {
+      "id": "244",
+      "payload": {
+        "scaleXYZ": {
+          "scaleX": {
+            "objkey": "241"
+          },
+          "scaleY": {
+            "objkey": "242"
+          },
+          "scaleZ": {
+            "objkey": "243"
+          },
+          "sourceKey": "240"
+        }
+      }
+    },
+    {
+      "id": "245",
+      "payload": {
+        "point3": {
+          "x": 0.682932085520024,
+          "y": 0.7662574487816385,
+          "z": 2.1150497334743967
+        }
+      }
+    },
+    {
+      "id": "246",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 0.5191047149219399,
+            "y": -0.6194743109443929,
+            "z": 0.5888818837642921
+          },
+          "z": {
+            "x": 8.673617379884038e-17,
+            "y": 0.6889839080350566,
+            "z": 0.7247766376399978
+          },
+          "position": {
+            "objkey": "245"
+          }
+        }
+      }
+    },
+    {
+      "id": "247",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "248",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "247"
+          }
+        }
+      }
+    },
+    {
+      "id": "249",
+      "payload": {
+        "vectorSource": {
+          "metadata": "{\"schemaVersion\":\"1.6.0\",\"shapes\":[{\"type\":\"boolean\",\"id\":\"s3\",\"operation\":\"union\",\"children\":[{\"id\":\"s2\",\"path\":{\"contours\":[{\"start\":{\"x\":0.45920000000000116,\"y\":-0.573129411764705},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":1.4592000000000012,\"y\":-0.573129411764705}},{\"type\":\"line\",\"to\":{\"x\":1.4592000000000012,\"y\":0.42687058823529495}},{\"type\":\"line\",\"to\":{\"x\":0.45920000000000116,\"y\":0.42687058823529495}}],\"closed\":true}]},\"transform\":{\"translate\":{\"x\":-0.9592000000000012,\"y\":0.073129411764705},\"rotateDeg\":-46.89324610645616},\"style\":{\"fill\":\"#dedede\",\"fillOpacity\":0.8,\"stroke\":\"#333333\",\"strokeWidth\":0.5},\"fillRule\":\"nonzero\",\"type\":\"rect\",\"cornerRadius\":0},{\"id\":\"s1\",\"path\":{\"contours\":[{\"start\":{\"x\":-0.5,\"y\":-0.5},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.5}}],\"closed\":true}]},\"transform\":{\"translate\":{\"x\":0,\"y\":0},\"rotateDeg\":0},\"style\":{\"fill\":\"#dedede\",\"fillOpacity\":0.8,\"stroke\":\"#333333\",\"strokeWidth\":0.5},\"fillRule\":\"nonzero\",\"type\":\"rect\",\"cornerRadius\":0}],\"result\":{\"contours\":[{\"start\":{\"x\":-0.5,\"y\":-0.197494},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":-0.706721,\"y\":0.023361}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.216853}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.197494,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.023361,\"y\":0.706721}},{\"type\":\"line\",\"to\":{\"x\":0.216853,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.197494}},{\"type\":\"line\",\"to\":{\"x\":0.706721,\"y\":-0.023361}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.216853}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":0.197494,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.023361,\"y\":-0.706721}},{\"type\":\"line\",\"to\":{\"x\":-0.216853,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":-0.197494}}],\"closed\":true}]},\"path\":{\"contours\":[{\"start\":{\"x\":-0.538213279913145,\"y\":-0.15666798844230806},\"segments\":[{\"type\":\"line\",\"to\":{\"x\":-0.6099753598057772,\"y\":-0.07999936670243993}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.6033607505602168,\"y\":0.12010676547425048}},{\"type\":\"line\",\"to\":{\"x\":-0.5448278891587054,\"y\":0.1748938476686151}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.5,\"y\":0.2782542223884308}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":0.3584265}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.3584265,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.25341374589918275,\"y\":0.5}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.15666798844230806,\"y\":0.538213279913145}},{\"type\":\"line\",\"to\":{\"x\":-0.07999936670243993,\"y\":0.6099753598057772}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.12010676547425048,\"y\":0.6033607505602168}},{\"type\":\"line\",\"to\":{\"x\":0.1748938476686151,\"y\":0.5448278891587054}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.2782542223884308,\"y\":0.5}},{\"type\":\"line\",\"to\":{\"x\":0.3584265,\"y\":0.5}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.5,\"y\":0.3584265}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":0.25341374589918275}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.538213279913145,\"y\":0.15666798844230806}},{\"type\":\"line\",\"to\":{\"x\":0.6099753598057772,\"y\":0.07999936670243993}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.6033607505602168,\"y\":-0.12010676547425048}},{\"type\":\"line\",\"to\":{\"x\":0.5448278891587054,\"y\":-0.1748938476686151}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.5,\"y\":-0.2782542223884308}},{\"type\":\"line\",\"to\":{\"x\":0.5,\"y\":-0.3584265}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":0.3584265,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":0.25341374589918275,\"y\":-0.5}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":0.15666798844230806,\"y\":-0.538213279913145}},{\"type\":\"line\",\"to\":{\"x\":0.07999936670243993,\"y\":-0.6099753598057772}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.12010676547425048,\"y\":-0.6033607505602168}},{\"type\":\"line\",\"to\":{\"x\":-0.1748938476686151,\"y\":-0.5448278891587054}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.2782542223884308,\"y\":-0.5}},{\"type\":\"line\",\"to\":{\"x\":-0.3584265,\"y\":-0.5}},{\"type\":\"arc\",\"rx\":0.14157350000000005,\"ry\":0.14157350000000005,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":false,\"to\":{\"x\":-0.5,\"y\":-0.3584265}},{\"type\":\"line\",\"to\":{\"x\":-0.5,\"y\":-0.25341374589918275}},{\"type\":\"arc\",\"rx\":0.14157377189575954,\"ry\":0.14157377189575954,\"xAxisRotation\":0,\"largeArc\":false,\"sweep\":true,\"to\":{\"x\":-0.538213279913145,\"y\":-0.15666798844230806}}],\"closed\":true}]},\"transform\":{\"translate\":{\"x\":0,\"y\":0},\"rotateDeg\":0},\"style\":{\"fill\":\"#dedede\",\"fillOpacity\":0.8,\"stroke\":\"#333333\",\"strokeWidth\":0.5},\"fillRule\":\"evenodd\",\"modelingProperties\":{\"transformAllowScale\":false,\"transformAllowScaleNonUniform\":false},\"edgeTreatment\":{\"kind\":\"radius\",\"value\":0.14157377189575954}}]}",
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32.963773mm\" height=\"32.963773mm\" viewBox=\"-1.648189 -1.648189 3.296377 3.296377\">\n  <path d=\"M -0.538213,-0.156668 L -0.609975,-0.079999 A 0.141574 0.141574 0 0 0 -0.603361,0.120107 L -0.544828,0.174894 A 0.141574 0.141574 0 0 1 -0.5,0.278254 L -0.5,0.358427 A 0.141574 0.141574 0 0 0 -0.358426,0.5 L -0.253414,0.5 A 0.141574 0.141574 0 0 1 -0.156668,0.538213 L -0.079999,0.609975 A 0.141574 0.141574 0 0 0 0.120107,0.603361 L 0.174894,0.544828 A 0.141574 0.141574 0 0 1 0.278254,0.5 L 0.358427,0.5 A 0.141574 0.141574 0 0 0 0.5,0.358427 L 0.5,0.253414 A 0.141574 0.141574 0 0 1 0.538213,0.156668 L 0.609975,0.079999 A 0.141574 0.141574 0 0 0 0.603361,-0.120107 L 0.544828,-0.174894 A 0.141574 0.141574 0 0 1 0.5,-0.278254 L 0.5,-0.358426 A 0.141574 0.141574 0 0 0 0.358427,-0.5 L 0.253414,-0.5 A 0.141574 0.141574 0 0 1 0.156668,-0.538213 L 0.079999,-0.609975 A 0.141574 0.141574 0 0 0 -0.120107,-0.603361 L -0.174894,-0.544828 A 0.141574 0.141574 0 0 1 -0.278254,-0.5 L -0.358426,-0.5 A 0.141574 0.141574 0 0 0 -0.5,-0.358426 L -0.5,-0.253414 A 0.141574 0.141574 0 0 1 -0.538213,-0.156668 Z\" fill=\"#dedede\" fill-opacity=\"0.8\" stroke=\"#333333\" stroke-width=\"0.5\" fill-rule=\"evenodd\"/>\n</svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "250",
+      "payload": {
+        "scalar": {
+          "value": 0.7200086001600499
+        }
+      }
+    },
+    {
+      "id": "251",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "252",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "253",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "254",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "255",
+      "payload": {
+        "extrusion": {
+          "profilekey": "249",
+          "referencePlacement": {
+            "objkey": "248"
+          },
+          "distance": {
+            "objkey": "250"
+          },
+          "scaleStart": {
+            "objkey": "251"
+          },
+          "scaleEnd": {
+            "objkey": "252"
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "253"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "254"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "256",
+      "payload": {
+        "point3": {
+          "z": -0.3600043058395386
+        }
+      }
+    },
+    {
+      "id": "257",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "256"
+          }
+        }
+      }
+    },
+    {
+      "id": "258",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "255",
+          "placement": {
+            "objkey": "257"
+          }
+        }
+      }
+    },
+    {
+      "id": "259",
+      "payload": {
+        "scalar": {
+          "value": 0.461418671725896
+        }
+      }
+    },
+    {
+      "id": "260",
+      "payload": {
+        "scalar": {
+          "value": 0.461418671725896
+        }
+      }
+    },
+    {
+      "id": "261",
+      "payload": {
+        "scalar": {
+          "value": 0.461418671725896
+        }
+      }
+    },
+    {
+      "id": "262",
+      "payload": {
+        "scaleXYZ": {
+          "scaleX": {
+            "objkey": "259"
+          },
+          "scaleY": {
+            "objkey": "260"
+          },
+          "scaleZ": {
+            "objkey": "261"
+          },
+          "sourceKey": "258"
+        }
+      }
+    },
+    {
+      "id": "263",
+      "payload": {
+        "point3": {
+          "x": 0.5535550713539124,
+          "y": 1.958563016622593,
+          "z": 2.9591714739461636
+        }
+      }
+    },
+    {
+      "id": "264",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": -0.8827074393281522,
+            "y": 0.14506561575566954,
+            "z": -0.44697152446231414
+          },
+          "z": {
+            "x": -3.880933474099304e-17,
+            "y": 0.9511591780587703,
+            "z": 0.3087008551892342
+          },
+          "position": {
+            "objkey": "263"
+          }
+        }
+      }
+    },
+    {
+      "id": "265",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "226",
+          "placement": {
+            "objkey": "228"
+          }
+        },
+        "propertySetKey": "286"
+      }
+    },
+    {
+      "id": "266",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "244",
+          "placement": {
+            "objkey": "246"
+          }
+        },
+        "propertySetKey": "288"
+      }
+    },
+    {
+      "id": "267",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "262",
+          "placement": {
+            "objkey": "264"
+          }
+        },
+        "propertySetKey": "290"
+      }
+    },
+    {
+      "id": "268",
+      "payload": {
+        "sweep": {
+          "sourceKeys": [
+            "265",
+            "266",
+            "267"
+          ]
+        }
+      }
+    },
+    {
+      "id": "269",
+      "payload": {
+        "point3": {
+          "x": -0.129777203778338,
+          "y": -0.12504413666615788,
+          "z": 1.8735069347898712
+        }
+      }
+    },
+    {
+      "id": "270",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "269"
+          }
+        }
+      }
+    },
+    {
+      "id": "271",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "208",
+          "placement": {
+            "objkey": "210"
+          }
+        },
+        "propertySetKey": "292"
+      }
+    },
+    {
+      "id": "272",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "268",
+          "placement": {
+            "objkey": "270"
+          }
+        },
+        "propertySetKey": "294"
+      }
+    },
+    {
+      "id": "273",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "274",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_UNION",
+          "entityA": "271",
+          "entityB": "272",
+          "blendRadius": {
+            "objkey": "273"
+          }
+        }
+      }
+    },
+    {
+      "id": "275",
+      "payload": {
+        "property": {
+          "stringValue": "10",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "276",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "275"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "277",
+      "payload": {
+        "property": {
+          "stringValue": "1",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "278",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "277"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "279",
+      "payload": {
+        "property": {
+          "stringValue": "2",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "280",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "279"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "281",
+      "payload": {
+        "property": {
+          "stringValue": "2",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "282",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "281"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "283",
+      "payload": {
+        "property": {
+          "stringValue": "3",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "284",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "283"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "285",
+      "payload": {
+        "property": {
+          "stringValue": "9",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "286",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "285"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "287",
+      "payload": {
+        "property": {
+          "stringValue": "9",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "288",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "287"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "289",
+      "payload": {
+        "property": {
+          "stringValue": "9",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "290",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "289"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "291",
+      "payload": {
+        "property": {
+          "stringValue": "2",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "292",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "291"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "293",
+      "payload": {
+        "property": {
+          "stringValue": "9",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "294",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "293"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "295",
+      "payload": {
+        "point3": {
+          "x": 0.7148168563694455,
+          "y": -0.2507961716520576,
+          "z": 2.333998203277588
+        }
+      }
+    },
+    {
+      "id": "296",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "295"
+          }
+        }
+      }
+    },
+    {
+      "id": "297",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "274",
+          "placement": {
+            "objkey": "296"
+          }
+        },
+        "propertySetKey": "299"
+      }
+    },
+    {
+      "id": "298",
+      "payload": {
+        "property": {
+          "stringValue": "11",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "299",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "298"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "300",
+      "payload": {
+        "componentApplication": {
+          "componentKey": "150"
+        }
+      }
+    },
+    {
+      "id": "301",
+      "payload": {
+        "point3": {
+          "x": -0.5387171840842921,
+          "y": -0.3477231704440079,
+          "z": -1.9727799975789142
+        }
+      }
+    },
+    {
+      "id": "302",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": -4.371139000758362e-8,
+            "y": -0.9999999999999989
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "301"
+          }
+        }
+      }
+    },
+    {
+      "id": "303",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "300",
+          "placement": {
+            "objkey": "302"
+          }
+        }
+      }
+    },
+    {
+      "id": "304",
+      "payload": {
+        "scalar": {
+          "value": 0.6618508586895665
+        }
+      }
+    },
+    {
+      "id": "305",
+      "payload": {
+        "scalar": {
+          "value": 0.6618508586895665
+        }
+      }
+    },
+    {
+      "id": "306",
+      "payload": {
+        "scalar": {
+          "value": 0.6618508586895665
+        }
+      }
+    },
+    {
+      "id": "307",
+      "payload": {
+        "scaleXYZ": {
+          "scaleX": {
+            "objkey": "304"
+          },
+          "scaleY": {
+            "objkey": "305"
+          },
+          "scaleZ": {
+            "objkey": "306"
+          },
+          "sourceKey": "303"
+        }
+      }
+    },
+    {
+      "id": "308",
+      "payload": {
+        "point3": {
+          "x": -9.916560173034668,
+          "y": -0.2611182630062103,
+          "z": 2.35976243019104
+        }
+      }
+    },
+    {
+      "id": "309",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "308"
+          }
+        }
+      }
+    },
+    {
+      "id": "310",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "307",
+          "placement": {
+            "objkey": "309"
+          }
+        }
+      }
+    },
+    {
+      "id": "311",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "312",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "311"
+          }
+        }
+      }
+    },
+    {
+      "id": "313",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "183",
+          "placement": {
+            "objkey": "312"
+          }
+        },
+        "propertySetKey": "280"
+      }
+    },
+    {
+      "id": "314",
+      "payload": {
+        "point3": {
+          "x": -3.049901012750059,
+          "y": -0.01767522112710651,
+          "z": 0.02576422691345215
+        }
+      }
+    },
+    {
+      "id": "315",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "314"
+          }
+        }
+      }
+    },
+    {
+      "id": "316",
+      "payload": {
+        "cloneReferenced": {
+          "linkId": "310"
+        }
+      }
+    },
+    {
+      "id": "317",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "316",
+          "placement": {
+            "objkey": "315"
+          }
+        }
+      }
+    },
+    {
+      "id": "318",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_CUT",
+          "entityA": "313",
+          "entityB": "317"
+        }
+      }
+    },
+    {
+      "id": "319",
+      "payload": {
+        "property": {
+          "stringValue": "2",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "320",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "319"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "321",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "322",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "321"
+          }
+        }
+      }
+    },
+    {
+      "id": "323",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "318",
+          "placement": {
+            "objkey": "322"
+          }
+        },
+        "propertySetKey": "320"
+      }
+    },
+    {
+      "id": "324",
+      "payload": {
+        "point3": {
+          "x": -2.626697544427305,
+          "y": -0.01767522112710651,
+          "z": 0.02576422691345215
+        }
+      }
+    },
+    {
+      "id": "325",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "324"
+          }
+        }
+      }
+    },
+    {
+      "id": "326",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "307",
+          "placement": {
+            "objkey": "325"
+          }
+        }
+      }
+    },
+    {
+      "id": "327",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "328",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_UNION",
+          "entityA": "323",
+          "entityB": "326",
+          "blendRadius": {
+            "objkey": "327"
+          }
+        }
+      }
+    },
+    {
+      "id": "329",
+      "payload": {
+        "component": {
+          "rootKeys": [
+            "297"
+          ],
+          "registryKey": "151",
+          "name": "8"
+        }
+      }
+    },
+    {
+      "id": "330",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "333"
+          ],
+          "name": "13"
+        }
+      }
+    },
+    {
+      "id": "331",
+      "payload": {
+        "property": {
+          "stringValue": "4",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "332",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "331",
+            "335"
+          ],
+          "name": "12"
+        }
+      }
+    },
+    {
+      "id": "333",
+      "payload": {
+        "property": {
+          "propertySetReferenceKey": "332",
+          "name": "12"
+        }
+      }
+    },
+    {
+      "id": "334",
+      "payload": {
+        "vectorSource": {
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"scale(0.010000000000000002) translate(-302.12800000000004,-224.4025)\"><path d=\"M170.169,1.993l61.956,171.41l-196.152,-48.075l134.196,-123.335Z\" style=\"fill:#fff;\"/><path d=\"M421.626,0l140.801,115.737l-193.197,58.833l52.396,-174.57Z\" style=\"fill:#fff;\"/><path d=\"M299.143,144.777l55.592,102.044l-111.183,-0l55.591,-102.044Z\" style=\"fill:#fff;\"/><path d=\"M449.211,415.945c-43.856,20.956 -94.083,32.86 -147.44,32.86c-46.467,0 -90.559,-9.028 -130.137,-25.2l31.023,-56.52l-74.788,-41.051l-30.246,55.104c-47.818,-36.929 -82.646,-86.599 -97.623,-142.966c73.097,32.223 161.491,52.942 257.512,57.613l-0,49.093l85.314,-0l-0,-49.204c97.864,-5.021 187.725,-26.716 261.43,-60.258c-13.056,51.555 -42.684,97.632 -83.694,133.659l-21.891,-30.868l-69.591,49.352l20.131,28.386Z\" style=\"fill:#fff;\"/></g></svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "335",
+      "payload": {
+        "property": {
+          "entityLink": "334",
+          "name": "22"
+        }
+      }
+    },
+    {
+      "id": "336",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "337",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "336"
+          }
+        }
+      }
+    },
+    {
+      "id": "338",
+      "payload": {
+        "vectorSource": {
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"scale(0.010000000000000002) translate(-283.5975,-196.24050000000005)\"><path d=\"M42.854,259.774c-11.941,-14.3 -35.081,-44.527 -42.854,-62.959c12.32,7.224 35.987,38.797 49.331,46.386c9.209,-26.543 22.948,-68.286 22.948,-68.286c0,-0 0.122,40.905 -1.994,68.609c14.28,7.773 29.106,15.375 44.473,22.411c7.647,-26.964 17.142,-58.999 17.142,-58.999c-0,-0 2.406,39.586 1.99,67.322c15.019,6.18 30.527,11.703 46.521,16.23c6.252,-28.683 16.072,-70.442 16.072,-70.442c-0,-0 5.778,48.79 6.084,75.974c16.692,3.604 33.885,6.022 51.576,6.897c3.626,-29.14 9.679,-71.977 9.679,-71.977c0,0 9.481,44.817 12.622,72.25c19.025,-0.456 37.925,-2.604 56.529,-6.077c-1.526,-28.771 -2.995,-65.876 -2.995,-65.876c0,0 14.461,35.341 23.065,61.603c18.847,-4.498 37.317,-10.252 55.226,-16.866c-1.896,-28.711 -3.837,-65.568 -3.837,-65.568c-0,-0 13.772,32.443 22.787,58.177c16.812,-6.901 33.045,-14.466 48.535,-22.343c-3.937,-29.107 -9.106,-72.94 -9.106,-72.94c-0,-0 20.806,47.565 31.279,73.305c19.768,-10.789 52.788,-43.528 69.268,-54.048c-10.088,26.464 -42.555,59.677 -62.174,78.262c3.69,26.166 6.029,63.628 6.029,63.628c-0,-0 -14.48,-24.213 -24.582,-48.067c-14.94,11.11 -31.644,20.509 -49.744,28.288c1.668,25.921 1.587,59.42 1.587,59.42c0,0 -13.574,-26.444 -22.088,-51.496c-17.463,6.043 -35.982,10.756 -55.272,14.209c1.272,25.81 0.766,58.548 0.766,58.548c0,-0 -14.467,-29.115 -22.505,-55.226c-20.813,2.655 -42.361,3.95 -64.315,3.964c-3.459,24.898 -9.217,53.995 -9.217,53.995c-0,0 -8.165,-28.261 -11.746,-54.367c-20.003,-0.737 -39.29,-2.573 -57.697,-5.595c-5.621,23.367 -13.026,48.551 -13.026,48.551c0,-0 -5.173,-26.808 -6.629,-52.307c-17.639,-3.869 -34.351,-8.939 -49.973,-15.296c-7.104,24.425 -17.479,53.462 -17.479,53.462c0,0 -4.712,-35.092 -3.399,-63.071c-15.761,-8.168 -30.164,-17.883 -43.005,-29.25c-8.437,24.976 -22.735,58.71 -22.735,58.71c0,0 -3.905,-51.46 2.863,-79.145Z\" style=\"fill:#fff;\"/><path d=\"M13.508,101.973c-10.027,-8.422 16.755,-96.593 87.35,-90.71c70.595,5.883 94.183,86.437 77.711,91.143c-16.472,4.706 -17.665,-45.341 -78.37,-46.141c-64.155,-0.845 -75.12,55.426 -86.691,45.708Z\" style=\"fill:#fff;\"/><path d=\"M236.217,204.52c-5.64,-8.422 2.195,-86.152 41.904,-80.269c39.709,5.883 57.796,77.602 48.531,82.308c-9.266,4.706 -9.936,-18.835 -44.082,-19.635c-36.087,-0.845 -39.845,27.314 -46.353,17.596Z\" style=\"fill:#fff;\"/><path d=\"M531.752,90.991c10.026,-8.421 -16.755,-96.592 -87.35,-90.709c-70.595,5.882 -94.184,86.436 -77.711,91.142c16.472,4.707 17.664,-45.341 78.37,-46.14c64.155,-0.846 75.12,55.426 86.691,45.707Z\" style=\"fill:#fff;\"/></g></svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "339",
+      "payload": {
+        "scalar": {
+          "value": 2.913631052785476
+        }
+      }
+    },
+    {
+      "id": "340",
+      "payload": {
+        "scalar": {
+          "value": 0.6953629273652673
+        }
+      }
+    },
+    {
+      "id": "341",
+      "payload": {
+        "scalar": {
+          "value": 0.8763347017152947
+        }
+      }
+    },
+    {
+      "id": "342",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "343",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "344",
+      "payload": {
+        "extrusion": {
+          "profilekey": "338",
+          "referencePlacement": {
+            "objkey": "337"
+          },
+          "distance": {
+            "objkey": "339"
+          },
+          "scaleStart": {
+            "objkey": "340"
+          },
+          "scaleEnd": {
+            "objkey": "341"
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "342"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "343"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "345",
+      "payload": {
+        "property": {
+          "stringValue": "20",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "346",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "345"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "347",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "348",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "347"
+          }
+        }
+      }
+    },
+    {
+      "id": "349",
+      "payload": {
+        "vectorSource": {
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"scale(0.010000000000000002) translate(-322.09099999999995,-197.80700000000002)\"><path d=\"M199.484,1.993l61.956,171.41l-196.152,-48.075l134.196,-123.335Z\" style=\"fill:#fff;\"/><path d=\"M450.941,0l140.802,115.737l-193.198,58.833l52.396,-174.57Z\" style=\"fill:#fff;\"/><path d=\"M328.458,144.777l55.592,102.044l-111.183,-0l55.591,-102.044Z\" style=\"fill:#fff;\"/><path d=\"M0,202.58l37.504,109.202l89.347,-62.874l58.186,92.38l70.871,-63.701l56.255,65.08l81.626,-60.668l43.019,57.359l75.008,-73.904l46.328,39.709l86.038,-119.129l-86.038,169.87l-45.225,-50.741l-88.244,79.42l-34.195,-56.256l-103.687,67.287l-27.576,-70.596l-73.904,52.947l-75.008,-88.244l-97.068,63.977l-13.237,-151.118Z\" style=\"fill:#fff;\"/></g></svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "350",
+      "payload": {
+        "scalar": {
+          "value": 3.3684724021130994
+        }
+      }
+    },
+    {
+      "id": "351",
+      "payload": {
+        "scalar": {
+          "value": 0.7068461932985598
+        }
+      }
+    },
+    {
+      "id": "352",
+      "payload": {
+        "scalar": {
+          "value": 0.8345300795180027
+        }
+      }
+    },
+    {
+      "id": "353",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "354",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "355",
+      "payload": {
+        "extrusion": {
+          "profilekey": "349",
+          "referencePlacement": {
+            "objkey": "348"
+          },
+          "distance": {
+            "objkey": "350"
+          },
+          "scaleStart": {
+            "objkey": "351"
+          },
+          "scaleEnd": {
+            "objkey": "352"
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "353"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "354"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "356",
+      "payload": {
+        "property": {
+          "stringValue": "19",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "357",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "356"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "358",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "359",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "358"
+          }
+        }
+      }
+    },
+    {
+      "id": "360",
+      "payload": {
+        "scalar": {
+          "value": 4.2686566901871235
+        }
+      }
+    },
+    {
+      "id": "361",
+      "payload": {
+        "scalar": {
+          "value": 0.7
+        }
+      }
+    },
+    {
+      "id": "362",
+      "payload": {
+        "scalar": {
+          "value": 0.9
+        }
+      }
+    },
+    {
+      "id": "363",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "364",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "365",
+      "payload": {
+        "extrusion": {
+          "profilekey": "334",
+          "referencePlacement": {
+            "objkey": "359"
+          },
+          "distance": {
+            "objkey": "360"
+          },
+          "scaleStart": {
+            "objkey": "361"
+          },
+          "scaleEnd": {
+            "objkey": "362"
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "363"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "364"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "366",
+      "payload": {
+        "property": {
+          "stringValue": "18",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "367",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "366"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "368",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "369",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "368"
+          }
+        }
+      }
+    },
+    {
+      "id": "370",
+      "payload": {
+        "vectorSource": {
+          "svgSource": "<svg xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"scale(0.010000000000000002) translate(-268.04200000000003,-236.671)\"><g><circle cx=\"163.605\" cy=\"125.483\" r=\"125.483\" style=\"fill:#fff;\"/><path d=\"M567.851,166.781l-200.932,0.001c0,-55.706 44.98,-100.864 100.466,-100.864c55.486,0 100.466,45.158 100.466,100.863Z\" style=\"fill:#fff;\"/><path d=\"M176.878,383.336c-90.229,-78.458 -176.878,-183.198 -176.878,-183.198c0,-0 189.019,187.43 281.146,173.135c18.888,-2.931 44.42,-12.172 73.077,-25.011l15.873,30.57l58.771,-27.797l-12.392,-33.403c99.859,-52.667 206.97,-123.054 206.97,-123.054c0,0 -196.961,278.764 -301.795,273.204c-28.468,-1.509 -65.194,-21.936 -103.594,-50.894l15.438,-20.583l-45.269,-27.003l-11.347,14.034Z\" style=\"fill:#fff;\"/></g></g></svg>",
+          "sourceToModelScale": 1.0
+        }
+      }
+    },
+    {
+      "id": "371",
+      "payload": {
+        "scalar": {
+          "value": 2.7124604395285123
+        }
+      }
+    },
+    {
+      "id": "372",
+      "payload": {
+        "scalar": {
+          "value": 0.7404341004836439
+        }
+      }
+    },
+    {
+      "id": "373",
+      "payload": {
+        "scalar": {
+          "value": 0.7286815433502047
+        }
+      }
+    },
+    {
+      "id": "374",
+      "payload": {
+        "scalar": {
+          "value": 1.0
+        }
+      }
+    },
+    {
+      "id": "375",
+      "payload": {
+        "scalar": {
+          "value": 2.0
+        }
+      }
+    },
+    {
+      "id": "376",
+      "payload": {
+        "extrusion": {
+          "profilekey": "370",
+          "referencePlacement": {
+            "objkey": "369"
+          },
+          "distance": {
+            "objkey": "371"
+          },
+          "scaleStart": {
+            "objkey": "372"
+          },
+          "scaleEnd": {
+            "objkey": "373"
+          },
+          "presentationType": "EXTRUSION_PRESENTATION_SOLID",
+          "bufferConfig": {
+            "distance": {
+              "objkey": "374"
+            },
+            "joinType": "VECTOR_JOIN_TYPE_MITER",
+            "miterLimit": {
+              "objkey": "375"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "377",
+      "payload": {
+        "property": {
+          "stringValue": "17",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "378",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "377"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "379",
+      "payload": {
+        "componentApplication": {
+          "componentKey": "329"
+        }
+      }
+    },
+    {
+      "id": "380",
+      "payload": {
+        "componentApplication": {
+          "componentKey": "329"
+        }
+      }
+    },
+    {
+      "id": "381",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "382",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "381"
+          }
+        }
+      }
+    },
+    {
+      "id": "383",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "380",
+          "placement": {
+            "objkey": "382"
+          }
+        }
+      }
+    },
+    {
+      "id": "384",
+      "payload": {
+        "point3": {
+          "x": 1.1882239509940682,
+          "y": 0.015398845825559171,
+          "z": 2.1622573147583735
+        }
+      }
+    },
+    {
+      "id": "385",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 0.019139042176780238,
+            "y": 0.9998168317569751
+          },
+          "z": {
+            "x": 0.995235077197202,
+            "y": -0.019051335717979123,
+            "z": 0.09562524626708317
+          },
+          "position": {
+            "objkey": "384"
+          }
+        }
+      }
+    },
+    {
+      "id": "386",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "344",
+          "placement": {
+            "objkey": "385"
+          }
+        },
+        "propertySetKey": "346"
+      }
+    },
+    {
+      "id": "387",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_CUT",
+          "entityA": "383",
+          "entityB": "386"
+        }
+      }
+    },
+    {
+      "id": "388",
+      "payload": {
+        "point3": {
+          "x": 4.8062286376953125,
+          "y": -3.8812084197998047
+        }
+      }
+    },
+    {
+      "id": "389",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "388"
+          }
+        }
+      }
+    },
+    {
+      "id": "390",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "387",
+          "placement": {
+            "objkey": "389"
+          }
+        },
+        "propertySetKey": "392"
+      }
+    },
+    {
+      "id": "391",
+      "payload": {
+        "property": {
+          "stringValue": "2",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "392",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "391"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "393",
+      "payload": {
+        "componentApplication": {
+          "componentKey": "329"
+        }
+      }
+    },
+    {
+      "id": "394",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "395",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "394"
+          }
+        }
+      }
+    },
+    {
+      "id": "396",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "393",
+          "placement": {
+            "objkey": "395"
+          }
+        }
+      }
+    },
+    {
+      "id": "397",
+      "payload": {
+        "point3": {
+          "x": 1.1396593488240514,
+          "y": 0.09199435595132321,
+          "z": 2.435100555419922
+        }
+      }
+    },
+    {
+      "id": "398",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 0.0239079342745067,
+            "y": 0.9997141644883933
+          },
+          "z": {
+            "x": 0.9951328804110235,
+            "y": -0.023798373919652012,
+            "z": 0.09562524626708316
+          },
+          "position": {
+            "objkey": "397"
+          }
+        }
+      }
+    },
+    {
+      "id": "399",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "355",
+          "placement": {
+            "objkey": "398"
+          }
+        },
+        "propertySetKey": "357"
+      }
+    },
+    {
+      "id": "400",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_CUT",
+          "entityA": "396",
+          "entityB": "399"
+        }
+      }
+    },
+    {
+      "id": "401",
+      "payload": {
+        "point3": {
+          "x": 4.71293830871582,
+          "y": 4.287576198577881
+        }
+      }
+    },
+    {
+      "id": "402",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "401"
+          }
+        }
+      }
+    },
+    {
+      "id": "403",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "400",
+          "placement": {
+            "objkey": "402"
+          }
+        },
+        "propertySetKey": "405"
+      }
+    },
+    {
+      "id": "404",
+      "payload": {
+        "property": {
+          "stringValue": "2",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "405",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "404"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "406",
+      "payload": {
+        "propertySet": {
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "407",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "408",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "407"
+          }
+        }
+      }
+    },
+    {
+      "id": "409",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "379",
+          "placement": {
+            "objkey": "408"
+          }
+        },
+        "propertySetKey": "406"
+      }
+    },
+    {
+      "id": "410",
+      "payload": {
+        "point3": {
+          "x": 1.488293902429537,
+          "y": -0.06906105531445839,
+          "z": 2.427022905423269
+        }
+      }
+    },
+    {
+      "id": "411",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 0.06648471023329791,
+            "y": 0.997787443950461
+          },
+          "z": {
+            "x": 0.9968419415215232,
+            "y": -0.0664217093853779,
+            "z": -0.04352355851633119
+          },
+          "position": {
+            "objkey": "410"
+          }
+        }
+      }
+    },
+    {
+      "id": "412",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "365",
+          "placement": {
+            "objkey": "411"
+          }
+        },
+        "propertySetKey": "367"
+      }
+    },
+    {
+      "id": "413",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_CUT",
+          "entityA": "409",
+          "entityB": "412"
+        }
+      }
+    },
+    {
+      "id": "414",
+      "payload": {
+        "point3": {
+          "x": -3.7642321586608887,
+          "y": 3.8505570888519287
+        }
+      }
+    },
+    {
+      "id": "415",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "414"
+          }
+        }
+      }
+    },
+    {
+      "id": "416",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "413",
+          "placement": {
+            "objkey": "415"
+          }
+        },
+        "propertySetKey": "418"
+      }
+    },
+    {
+      "id": "417",
+      "payload": {
+        "property": {
+          "stringValue": "2",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "418",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "417"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "419",
+      "payload": {
+        "point3": {}
+      }
+    },
+    {
+      "id": "420",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "419"
+          }
+        }
+      }
+    },
+    {
+      "id": "421",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "379",
+          "placement": {
+            "objkey": "420"
+          }
+        },
+        "propertySetKey": "406"
+      }
+    },
+    {
+      "id": "422",
+      "payload": {
+        "point3": {
+          "x": 1.4212812911487092,
+          "y": -0.19847297571622713,
+          "z": 2.3256983757019043
+        }
+      }
+    },
+    {
+      "id": "423",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 0.015900371030840632,
+            "y": 0.999873581109673
+          },
+          "z": {
+            "x": 0.9952915664906594,
+            "y": -0.015827506086824254,
+            "z": 0.09562524626708314
+          },
+          "position": {
+            "objkey": "422"
+          }
+        }
+      }
+    },
+    {
+      "id": "424",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "376",
+          "placement": {
+            "objkey": "423"
+          }
+        },
+        "propertySetKey": "378"
+      }
+    },
+    {
+      "id": "425",
+      "payload": {
+        "csgOperation": {
+          "opType": "CSG_OP_TYPE_CUT",
+          "entityA": "421",
+          "entityB": "424"
+        }
+      }
+    },
+    {
+      "id": "426",
+      "payload": {
+        "point3": {
+          "x": -3.7016563415527344,
+          "y": -3.792731523513794
+        }
+      }
+    },
+    {
+      "id": "427",
+      "payload": {
+        "placement": {
+          "x": {
+            "x": 1.0
+          },
+          "z": {
+            "z": 1.0
+          },
+          "position": {
+            "objkey": "426"
+          }
+        }
+      }
+    },
+    {
+      "id": "428",
+      "payload": {
+        "instance": {
+          "instanceType": "INSTANCE_TYPE_ENTITY",
+          "linkId": "425",
+          "placement": {
+            "objkey": "427"
+          }
+        },
+        "propertySetKey": "430"
+      }
+    },
+    {
+      "id": "429",
+      "payload": {
+        "property": {
+          "stringValue": "2",
+          "name": "7"
+        }
+      }
+    },
+    {
+      "id": "430",
+      "payload": {
+        "propertySet": {
+          "properties": [
+            "429"
+          ],
+          "name": "5"
+        }
+      }
+    },
+    {
+      "id": "431",
+      "payload": {
+        "component": {
+          "rootKeys": [
+            "428",
+            "390",
+            "403",
+            "416"
+          ],
+          "registryKey": "330",
+          "name": "21"
+        }
+      }
+    }
+  ],
+  "colorLibrary": {
+    "recent": [
+      {
+        "l": 64.20261565141293,
+        "a": 27.90883623624246,
+        "b": 46.14563091432255
+      }
+    ]
+  }
+}
