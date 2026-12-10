@@ -12,6 +12,8 @@ A Part Kit for pumpkin lanterns. Each lantern fits an LED tea light that is 4 cm
 2. Create New Model
 3. File → "Import PartKit..." and select the downloaded .partkit file
 
+[See how to model your own](https://www.youtube.com/watch?v=0HNBigGyRLs)
+
 ## Additional images
 
 ![Pumpkin fit](fit.png)
