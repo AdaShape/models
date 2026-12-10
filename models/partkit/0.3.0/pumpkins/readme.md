@@ -2,7 +2,7 @@
 
 ![Pumpkin lanterns](all-of.png)
 
-A Part Kit for pumpkin lanterns. Each lantern fits an LED tea light with a 4 cm radius (8 cm diameter).
+A Part Kit for pumpkin lanterns. Each lantern fits an LED tea light that is 4 cm in diameter.
 
 - **Download:** [pumpkins.partkit](pumpkins.partkit) (use "Download raw file")
 - **Requires:** AdaShape 0.3.0 or newer: [adashape.com](https://adashape.com)
